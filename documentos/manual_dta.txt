@@ -1,0 +1,20 @@
+MANUAL DE CAPACITACIÓN DTA
+
+El programa de capacitación DTA está organizado en semanas y días de estudio.
+Cada actividad se identifica con un código. Por ejemplo, S2-D1 significa
+Semana 2, Día 1.
+
+Las actividades diarias se dividen en tres bloques. El Slot A se realiza de
+09:00 a 11:00. El Slot B se realiza de 11:00 a 13:00. El Slot C se realiza de
+14:00 a 16:00.
+
+La actividad S2-D1 consiste en crear un sistema RAG funcional utilizando
+LangChain y ChromaDB. El sistema debe cargar documentos propios, dividirlos
+en fragmentos, crear embeddings, guardarlos en una base de datos vectorial
+y responder preguntas utilizando la información recuperada.
+
+El entregable de S2-D1 es un repositorio con el RAG funcional, preguntas de
+prueba, instrucciones de ejecución y evidencia de las respuestas obtenidas.
+
+Las actividades terminadas deben moverse a la columna Completado del tablero
+Trello. Las evidencias deben guardarse dentro de la carpeta Semana_2.
